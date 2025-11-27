@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login | Operação Caça-Fantasmas</title>
+    <link rel="stylesheet" href="auth.css" />
+</head>
+
+<body>
+    <div class="auth-container">
+        <div class="auth-panel">
+            <div class="auth-header">
+                <div class="auth-logo">
+                    <img src="images/Figma.png" alt="Logo Caça-Fantasmas" />
+                </div>
+                <h1>Operação Caça-Fantasmas</h1>
+                <p class="auth-subtitle">Proteja-se contra fraudes online</p>
+            </div>
+
+            <div class="auth-forms">
+                <!-- Login -->
+                <form id="login-form" class="auth-form active">
+                    <h2>Entrar</h2>
+                    <div class="form-group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" placeholder="seu@email.com" required
+                            autocomplete="email" />
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Senha</label>
+                        <input type="password" id="login-password" placeholder="Sua senha" required
+                            autocomplete="current-password" />
+                    </div>
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="login-remember" checked />
+                        <label for="login-remember">Lembrar de mim</label>
+                    </div>
+                    <button type="submit" class="btn-primary btn-large">Entrar</button>
+                    <div class="form-footer">
+                        <p>Não tem uma conta? <a href="#" onclick="toggleForms(); return false;">Crie uma aqui</a></p>
+                    </div>
+                    <div id="login-error" class="error-message"></div>
+                </form>
+
+                <!-- Cadastro -->
+                <form id="signup-form" class="auth-form">
+                    <h2>Criar Conta</h2>
+                    <div class="form-group">
+                        <label for="signup-name">Nome Completo</label>
+                        <input type="text" id="signup-name" placeholder="Seu nome completo" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-email">Email</label>
+                        <input type="email" id="signup-email" placeholder="seu@email.com" required
+                            autocomplete="email" />
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-phone">Telefone</label>
+                        <input type="text" id="signup-phone" placeholder="(11) 90000-0000" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-cpf">CPF</label>
+                        <input type="text" id="signup-cpf" placeholder="000.000.000-00" required />
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-password">Senha</label>
+                        <input type="password" id="signup-password" placeholder="Crie uma senha forte" required
+                            autocomplete="new-password" />
+                        <small class="password-hint">Mínimo 6 caracteres</small>
+                    </div>
+                    <div class="form-group">
+                        <label for="signup-confirm">Confirmar Senha</label>
+                        <input type="password" id="signup-confirm" placeholder="Confirme sua senha" required
+                            autocomplete="new-password" />
+                    </div>
+                    <div class="form-group checkbox">
+                        <input type="checkbox" id="signup-terms" required />
+                        <label for="signup-terms">
+                            Concordo com os <a href="#" onclick="event.preventDefault()">Termos de Serviço</a>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn-primary btn-large">Criar Conta</button>
+                    <div class="form-footer">
+                        <p>Já tem uma conta? <a href="#" onclick="toggleForms(); return false;">Faça login aqui</a></p>
+                    </div>
+                    <div id="signup-error" class="error-message"></div>
+                </form>
+            </div>
+
+            <div class="auth-footer">
+                <p class="footer-text">
+                    A operação caça fantasmas foi desenvolvida com o intuito de detectar fraudes através de downloads de
+                    aplicativos suspeitos.
+                </p>
+                <div class="footer-links">
+                    <a href="https://www.gov.br/pf/pt-br/canais_atendimento/comunicacao-de-crimes" target="_blank"
+                        rel="noopener">Denuncie Aqui</a>
+                    <span>•</span>
+                    <a href="https://www.safernet.org.br/site/institucional/projetos/cnd" target="_blank"
+                        rel="noopener">Central de Denúncias</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="auth-visual">
+            <div class="visual-content">
+                <h2>Bem-vindo!</h2>
+                <p>Verifique links suspeitos e proteja-se contra golpes online.</p>
+                <div class="feature-list">
+                    <div class="feature-item">
+                        <span class="feature-icon">🔒</span>
+                        <span>Verificação de Segurança</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">📊</span>
+                        <span>Histórico de Links</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">⚡</span>
+                        <span>Análise Rápida</span>
+                    </div>
+                    <div class="feature-item">
+                        <span class="feature-icon">🛡️</span>
+                        <span>Proteção Completa</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

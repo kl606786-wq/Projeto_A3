@@ -1,0 +1,15 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/caca_fantasma
+    username: kaique_adm
+    password: "1234"
+  jpa:
+    hibernate:
+      ddl-auto: update # cria/atualiza tabelas automaticamente
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - Operação Caça-Fantasmas</title>
+    <link rel="stylesheet" href="auth.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="form-container">
+            <div class="logo">
+                <img src="images/ghost.png" alt="Fantasma" class="logo-img" />
+                <h2>Operação Caça-Fantasmas</h2>
+                <p>Proteja-se contra fraudes online</p>
+            </div>
+
+            <!-- Login -->
+            <form id="login-form" class="active">
+                <h3>Entrar</h3>
+
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" placeholder="seu@email.com" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="login-password">Senha</label>
+                    <input type="password" id="login-password" placeholder="Sua senha" required />
+                </div>
+
+                <div class="remember">
+                    <input type="checkbox" id="login-remember" />
+                    <label for="login-remember">Lembrar de mim</label>
+                </div>
+
+                <p class="error-message" id="login-error"></p>
+
+                <button type="submit" id="login-submit" class="btn-primary">Entrar</button>
+
+                <p class="switch-message">
+                    Não tem uma conta? <a href="#" onclick="toggleForms()">Crie uma aqui</a>
+                </p>
+
+                <p class="password-reset"><a href="#">Esqueceu a senha?</a></p>
+            </form>
+
+            <!-- Cadastro -->
+            <form id="signup-form">
+                <h3>Criar Conta</h3>
+
+                <div class="form-group">
+                    <label for="signup-name">Nome</label>
+                    <input type="text" id="signup-name" placeholder="Seu nome completo" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="signup-email">Email</label>
+                    <input type="email" id="signup-email" placeholder="seu@email.com" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="signup-password">Senha</label>
+                    <input type="password" id="signup-password" placeholder="Crie uma senha" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="signup-cpf">CPF</label>
+                    <input type="text" id="signup-cpf" placeholder="000.000.000-00" required />
+                </div>
+
+                <div class="form-group">
+                    <label for="signup-phone">Telefone</label>
+                    <input type="text" id="signup-phone" placeholder="(11) 98765-4321" required />
+                </div>
+
+                <p class="error-message" id="signup-error"></p>
+
+                <button type="submit" id="signup-submit" class="btn-primary">Criar Conta</button>
+
+                <p class="switch-message">
+                    Já possui uma conta? <a href="#" onclick="toggleForms()">Entrar</a>
+                </p>
+            </form>
+
+        </div>
+
+        <div class="info-container">
+            <h1>Bem-vindo!</h1>
+            <p>Verifique links suspeitos e proteja-se contra golpes online.</p>
+
+            <div class="features">
+                <button class="feature-btn">🔒 Verificação de Segurança</button>
+                <button class="feature-btn">📊 Histórico de Links</button>
+                <button class="feature-btn">⚡ Análise Rápida</button>
+                <button class="feature-btn">🛡️ Proteção Completa</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

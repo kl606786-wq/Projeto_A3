@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Operação Caça-Fantasmas</title>
+        <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+         <div class="topbar" aria-hidden="true"></div>
+         <header class="site-header">
+            <div class="brand">
+            </div>
+            <div class="container header-inner">
+                <nav class="main-nav" aria-label="Navegação principal">
+                </nav>
+                <div class="user-section">
+                    <span id="user-greeting" class="user-name"></span>
+                    <button id="logout-btn" class="btn-logout" title="Fazer logout">🚪 Sair</button>
+                </div>
+            </div>
+        </header>
+
+                        <main>
+                            <section class="hero-visual" role="banner" aria-labelledby="hero-title">
+                                <div class="container hero-inner">
+                                    <div class="hero-content">
+                                        <h1 id="hero-title">Operação Caça‑Fantasmas</h1>
+                                        <p class="hero-sub">Ação suspeita? Deixa que a gente verifica para você.</p>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <section class="promo container">
+                                <div class="promo-card">
+                                    <img src="images/1b9d79a7623c0ff9bbd65dcd14b65c16ee25a3ce.png" alt="Caca Fantasma" />
+                                    <div class="promo-actions">
+                                    </div>
+                                </div>
+
+                                <div class="promo-right">
+                                    <p class="lead">Cole o endereço do link abaixo e evite cair em golpes.</p>
+
+                                    <div class="crud-container">
+                                    <form id="link-form" class="check-link centered">
+                                        <input id="suspect-url" type="text" placeholder="Cole aqui o link suspeito" aria-label="Link suspeito" required />
+                                        <button type="submit" id="save-btn" class="btn-primary"></button>
+                                        <button type="button" id="check-btn" class="btn-search" aria-label="Verificar link">
+                                            <!-- SVG magnifying glass (small, uses currentColor) -->
+                                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                                                <path d="M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                                <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                            </svg>
+                                        </button>
+                                    </form>
+                                    
+                                    <div id="links-list" class="links-container">
+                                        <h3>Links Verificados</h3>
+                                        <table>
+                                            <thead>
+                                                <tr>
+                                                    <th>Status</th>
+                                                </tr>
+                                            </thead>
+                                            <tbody id="links-table-body">
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    
+                                    <div id="check-result" class="result" role="status" aria-live="polite"></div>
+                                    </div>
+                                </div>
+                            </section>
+
+                            <footer class="site-footer">
+                                <div class="container footer-inner">
+                                        <div class="footer-center">
+                                            <h4>Quem somos?</h4>
+                                            <p class="small">A operação caça fantasmas foi desenvolvida com o intuito de detectar fraudes através de downloads de aplicativos suspeitos.</p>
+                                        </div>
+                                    <div class="footer-right">
+                                        <h4>Denuncie Aqui <span class="check">✔︎</span></h4>
+                                        <ul>
+                                            <li><a href="https://www.gov.br/pf/pt-br/canais_atendimento/comunicacao-de-crimes" target="_blank" rel="noopener">Polícia Federal — Comunica PF</a></li>
+                                            <li><a href="https://www.safernet.org.br/site/institucional/projetos/cnd" target="_blank" rel="noopener">Central Nacional de Denúncias de Crimes Cibernéticos — SaferNet Brasil</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </footer>
+                        </main>
+
+                        <script src="script.js" defer></script>
+                    </body>
+                </html>
+
